@@ -1,1 +1,1 @@
-[Arquitectura de Información](Arquitectura de Información)
+[Arquitectura de Información](https://github.com/pic-k-myvibe/pic-k-myvibe-ux/wiki/Arquitectura-de-Informaci%C3%B3n)
